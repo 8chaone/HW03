@@ -147,7 +147,7 @@ int main()
 
 	for (int i = 0; i < 11; ++i)
 	{
-		itemInventory->AddItem(Item("Item" + to_string(i+1), i * 100));
+		itemInventory->AddItem(Item("Item" + to_string(i + 1), i * 100));
 	}
 
 	itemInventory->PrintAllItems();
